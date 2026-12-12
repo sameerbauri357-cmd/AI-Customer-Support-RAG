@@ -1,0 +1,25 @@
+# Customer Support Knowledge Base
+
+## Product Warranty
+All electronic products come with a 12-month warranty.
+Warranty starts from the date of purchase.
+Physical damage is not covered under warranty.
+Manufacturing defects are covered under warranty.
+
+## Product Replacement
+Customers can request replacement within 7 days of delivery.
+Products must be unused and in original packaging.
+Defective products can be replaced after inspection.
+
+## Refund Policy
+Refunds are processed within 5-7 business days after approval.
+Refunds are credited to the original payment method.
+
+## Delivery Policy
+Standard delivery takes 3-5 business days.
+Customers receive a tracking number after dispatch.
+
+## Complaint Resolution
+Every complaint receives a unique complaint ID.
+High-priority complaints should be reviewed first.
+Customer support should provide a resolution update within 24 hours.

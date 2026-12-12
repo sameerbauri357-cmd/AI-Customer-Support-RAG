@@ -1,0 +1,12 @@
+
+.venv/
+__pycache__/
+*.pyc
+
+complaints.db
+vector_db/
+
+.env
+.streamlit/secrets.toml
+
+.DS_Store
